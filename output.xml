@@ -1,23 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.11.0 on win32)" generated="2026-05-20T17:29:46.635652" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.11.0 on win32)" generated="2026-05-20T17:43:30.327611" rpa="false" schemaversion="5">
 <suite id="s1" name="Open Google" source="C:\Users\ManikantaV\Documents\demo2005\open_google.robot">
 <test id="s1-t1" name="Open Gogle" line="5">
 <kw name="Open Browser" owner="QWeb">
-<msg time="2026-05-20T17:29:47.983597" level="INFO">QWeb version number: 3.8.0</msg>
-<msg time="2026-05-20T17:29:50.015367" level="INFO">Browser: chrome</msg>
-<msg time="2026-05-20T17:29:50.016357" level="INFO">Browser version: 148.0.7778.178</msg>
-<msg time="2026-05-20T17:29:50.017350" level="INFO">Chromedriver version: 148.0.7778.178 (d096af1c9e98c45c3596e59620622b1a049bfecb-refs/branch-heads/7778@{#3196})</msg>
+<msg time="2026-05-20T17:43:31.650617" level="INFO">QWeb version number: 3.8.0</msg>
+<msg time="2026-05-20T17:43:33.975961" level="INFO">Browser: chrome</msg>
+<msg time="2026-05-20T17:43:33.975961" level="INFO">Browser version: 148.0.7778.178</msg>
+<msg time="2026-05-20T17:43:33.975961" level="INFO">Chromedriver version: 148.0.7778.178 (d096af1c9e98c45c3596e59620622b1a049bfecb-refs/branch-heads/7778@{#3196})</msg>
 <arg>https://www.google.com</arg>
 <arg>chrome</arg>
 <tag>Browser</tag>
 <tag>Interaction</tag>
 <doc>Open new browser to given url.</doc>
-<status status="PASS" start="2026-05-20T17:29:47.982584" elapsed="4.033662"/>
+<status status="PASS" start="2026-05-20T17:43:31.647609" elapsed="4.011748"/>
 </kw>
-<doc>I am opening goole url in chrome brower.</doc>
-<status status="PASS" start="2026-05-20T17:29:47.981595" elapsed="4.034651"/>
+<kw name="Close Browser" owner="QWeb">
+<msg time="2026-05-20T17:43:35.660352" level="INFO">${BROWSER_REUSE} = False</msg>
+<tag>Browser</tag>
+<tag>Interaction</tag>
+<doc>Close current browser.</doc>
+<status status="PASS" start="2026-05-20T17:43:35.659357" elapsed="2.201172"/>
+</kw>
+<doc>I am opening goole url in chrome brower. Test itsjndsjn</doc>
+<status status="PASS" start="2026-05-20T17:43:31.646097" elapsed="6.214432"/>
 </test>
-<status status="PASS" start="2026-05-20T17:29:46.637659" elapsed="5.379588"/>
+<status status="PASS" start="2026-05-20T17:43:30.329538" elapsed="7.532989"/>
 </suite>
 <statistics>
 <total>
