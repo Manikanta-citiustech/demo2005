@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.0 on win32)" generated="2026-05-20T17:29:46.635652" rpa="false" schemaversion="5">
+<suite id="s1" name="Open Google" source="C:\Users\ManikantaV\Documents\demo2005\open_google.robot">
+<test id="s1-t1" name="Open Gogle" line="5">
+<kw name="Open Browser" owner="QWeb">
+<msg time="2026-05-20T17:29:47.983597" level="INFO">QWeb version number: 3.8.0</msg>
+<msg time="2026-05-20T17:29:50.015367" level="INFO">Browser: chrome</msg>
+<msg time="2026-05-20T17:29:50.016357" level="INFO">Browser version: 148.0.7778.178</msg>
+<msg time="2026-05-20T17:29:50.017350" level="INFO">Chromedriver version: 148.0.7778.178 (d096af1c9e98c45c3596e59620622b1a049bfecb-refs/branch-heads/7778@{#3196})</msg>
+<arg>https://www.google.com</arg>
+<arg>chrome</arg>
+<tag>Browser</tag>
+<tag>Interaction</tag>
+<doc>Open new browser to given url.</doc>
+<status status="PASS" start="2026-05-20T17:29:47.982584" elapsed="4.033662"/>
+</kw>
+<doc>I am opening goole url in chrome brower.</doc>
+<status status="PASS" start="2026-05-20T17:29:47.981595" elapsed="4.034651"/>
+</test>
+<status status="PASS" start="2026-05-20T17:29:46.637659" elapsed="5.379588"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Open Google" id="s1" pass="1" fail="0" skip="0">Open Google</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

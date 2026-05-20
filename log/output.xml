@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.9 on win32)" generated="2026-05-20T17:23:53.320490" rpa="false" schemaversion="5">
+<suite id="s1" name="Open Google" source="C:\Users\ManikantaV\Documents\demo2005\open_google.robot">
+<test id="s1-t1" name="Open Gogle" line="5">
+<status status="FAIL" start="2026-05-20T17:23:53.396203" elapsed="0.001009">Test cannot be empty.</status>
+</test>
+<status status="FAIL" start="2026-05-20T17:23:53.349801" elapsed="0.047411"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Open Google" id="s1" pass="0" fail="1" skip="0">Open Google</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-05-20T17:23:53.394203" level="ERROR">Error in file 'C:\Users\ManikantaV\Documents\demo2005\open_google.robot' on line 2: Importing library 'QWeb' failed: ModuleNotFoundError: No module named 'QWeb'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\ManikantaV\AppData\Roaming\JetBrains\PyCharm2025.3\plugins\robotframework-intellij\lib\robotframework_debug_adapter
+  C:\Users\ManikantaV\Documents\demo2005
+  C:\Users\ManikantaV\AppData\Roaming\JetBrains\PyCharm2025.3\plugins\robotframework-intellij\lib
+  C:\Users\ManikantaV\AppData\Roaming\JetBrains\PyCharm2025.3\plugins\robotframework-intellij\lib\robotframework_ls\vendored
+  C:\Users\ManikantaV\AppData\Local\Programs\Python\Python311\python311.zip
+  C:\Users\ManikantaV\AppData\Local\Programs\Python\Python311\DLLs
+  C:\Users\ManikantaV\AppData\Local\Programs\Python\Python311\Lib
+  C:\Users\ManikantaV\AppData\Local\Programs\Python\Python311
+  C:\Users\ManikantaV\Documents\Robotframework_API_DB\venv
+  C:\Users\ManikantaV\Documents\Robotframework_API_DB\venv\Lib\site-packages</msg>
+</errors>
+</robot>
